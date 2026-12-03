@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-27T01:49:44",
+ "generated": "2026-12-03T00:32:30",
  "source": "https://x.com/z9_s8_y_9",
  "voice": {
   "provider": "Fish Audio",
   "model": "s2.1-pro",
-  "voice": "David",
-  "reference_id": "72324f5951924b2eb27faaf5630153b4"
+  "voice": "Adrian",
+  "reference_id": "bf322df2096a46f18c579d0baa36f41d"
  },
  "collections": [
   {
@@ -35,7 +35,7 @@
      "title": "A practice the Dragon Spirit is said to have taught: rib purification",
      "url": "https://x.com/z9_s8_y_9/status/2123057544998568036",
      "audio": "audio/01-2123057544998568036.mp3",
-     "audio_duration": 158.77,
+     "audio_duration": 155.35,
      "script": "audio/01-2123057544998568036.txt"
     },
     {
@@ -44,7 +44,7 @@
      "title": "The method for opening the bright nature of the chest",
      "url": "https://x.com/z9_s8_y_9/status/2122705308565008802",
      "audio": "audio/02-2122705308565008802.mp3",
-     "audio_duration": 44.46,
+     "audio_duration": 39.16,
      "script": "audio/02-2122705308565008802.txt"
     },
     {
@@ -53,7 +53,7 @@
      "title": "Why the chest tightens first: the secret of T5",
      "url": "https://x.com/z9_s8_y_9/status/2124095402823602435",
      "audio": "audio/03-2124095402823602435.mp3",
-     "audio_duration": 152.27,
+     "audio_duration": 143.39,
      "script": "audio/03-2124095402823602435.txt"
     },
     {
@@ -62,7 +62,7 @@
      "title": "The misunderstanding of abdominal breathing",
      "url": "https://x.com/z9_s8_y_9/status/2124096916912824825",
      "audio": "audio/04-2124096916912824825.mp3",
-     "audio_duration": 36.13,
+     "audio_duration": 29.83,
      "script": "audio/04-2124096916912824825.txt"
     },
     {
@@ -71,7 +71,7 @@
      "title": "Open the ribs before the belly",
      "url": "https://x.com/z9_s8_y_9/status/2125092226925736003",
      "audio": "audio/05-2125092226925736003.mp3",
-     "audio_duration": 144.3,
+     "audio_duration": 129.72,
      "script": "audio/05-2125092226925736003.txt"
     },
     {
@@ -80,7 +80,7 @@
      "title": "Reply: warmth at L2–L3, tension at T5",
      "url": "https://x.com/z9_s8_y_9/status/2124110202287149064",
      "audio": "audio/06-2124110202287149064.mp3",
-     "audio_duration": 41.8,
+     "audio_duration": 39.65,
      "script": "audio/06-2124110202287149064.txt"
     },
     {
@@ -89,7 +89,7 @@
      "title": "Reply: notice the ribcage; don't control the breath",
      "url": "https://x.com/z9_s8_y_9/status/2125200655971447192",
      "audio": "audio/07-2125200655971447192.mp3",
-     "audio_duration": 29.26,
+     "audio_duration": 27.87,
      "script": "audio/07-2125200655971447192.txt"
     },
     {
@@ -98,60 +98,60 @@
      "title": "Reply: T5 → solar plexus → lower dantian, with Om",
      "url": "https://x.com/z9_s8_y_9/status/2125234376791461993",
      "audio": "audio/08-2125234376791461993.mp3",
-     "audio_duration": 35.92,
+     "audio_duration": 34.74,
      "script": "audio/08-2125234376791461993.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 77.51,
+    "intro_duration": 71.08,
     "full": "audio/rib-purification-full.mp3",
-    "full_duration": 726.6,
+    "full_duration": 676.99,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 77.51
+      "duration": 71.08
      },
      {
       "file": "audio/01-2123057544998568036.mp3",
       "post_id": "2123057544998568036",
-      "duration": 158.77
+      "duration": 155.35
      },
      {
       "file": "audio/02-2122705308565008802.mp3",
       "post_id": "2122705308565008802",
-      "duration": 44.46
+      "duration": 39.16
      },
      {
       "file": "audio/03-2124095402823602435.mp3",
       "post_id": "2124095402823602435",
-      "duration": 152.27
+      "duration": 143.39
      },
      {
       "file": "audio/04-2124096916912824825.mp3",
       "post_id": "2124096916912824825",
-      "duration": 36.13
+      "duration": 29.83
      },
      {
       "file": "audio/05-2125092226925736003.mp3",
       "post_id": "2125092226925736003",
-      "duration": 144.3
+      "duration": 129.72
      },
      {
       "file": "audio/06-2124110202287149064.mp3",
       "post_id": "2124110202287149064",
-      "duration": 41.8
+      "duration": 39.65
      },
      {
       "file": "audio/07-2125200655971447192.mp3",
       "post_id": "2125200655971447192",
-      "duration": 29.26
+      "duration": 27.87
      },
      {
       "file": "audio/08-2125234376791461993.mp3",
       "post_id": "2125234376791461993",
-      "duration": 35.92
+      "duration": 34.74
      }
     ]
    },
@@ -194,7 +194,7 @@
      "title": "How to cultivate the unmoving mind (부동심 不動心)",
      "url": "https://x.com/z9_s8_y_9/status/2124124210348097894",
      "audio": "audio/01-2124124210348097894.mp3",
-     "audio_duration": 319.56,
+     "audio_duration": 299.0,
      "script": "audio/01-2124124210348097894.txt"
     },
     {
@@ -203,7 +203,7 @@
      "title": "Not a seesaw: activating both branches together",
      "url": "https://x.com/z9_s8_y_9/status/2124311217833718252",
      "audio": "audio/02-2124311217833718252.mp3",
-     "audio_duration": 32.86,
+     "audio_duration": 31.58,
      "script": "audio/02-2124311217833718252.txt"
     },
     {
@@ -212,7 +212,7 @@
      "title": "Meditating only on the parasympathetic is half the job",
      "url": "https://x.com/z9_s8_y_9/status/2125721289575068003",
      "audio": "audio/03-2125721289575068003.mp3",
-     "audio_duration": 187.38,
+     "audio_duration": 189.26,
      "script": "audio/03-2125721289575068003.txt"
     },
     {
@@ -221,7 +221,7 @@
      "title": "The real cheat code: release the sympathetic line in the back too",
      "url": "https://x.com/z9_s8_y_9/status/2125449913559585174",
      "audio": "audio/04-2125449913559585174.mp3",
-     "audio_duration": 71.6,
+     "audio_duration": 70.37,
      "script": "audio/04-2125449913559585174.txt"
     },
     {
@@ -230,7 +230,7 @@
      "title": "Why \"Vagus Nerve Hacks\" Only Solve Half the Problem (The Front-Back Autonomic Symmetry)",
      "url": "https://x.com/z9_s8_y_9/status/2125568477163634820",
      "audio": "audio/05-2125568477163634820.mp3",
-     "audio_duration": 151.98,
+     "audio_duration": 149.24,
      "script": "audio/05-2125568477163634820.txt"
     },
     {
@@ -239,7 +239,7 @@
      "title": "The Iron Wall: training for the wind (English)",
      "url": "https://x.com/z9_s8_y_9/status/2125606840725860488",
      "audio": "audio/06-2125606840725860488.mp3",
-     "audio_duration": 47.2,
+     "audio_duration": 49.45,
      "script": "audio/06-2125606840725860488.txt"
     },
     {
@@ -248,55 +248,55 @@
      "title": "Zhongji: the switch for the fourth dhyāna",
      "url": "https://x.com/z9_s8_y_9/status/2126079015685627940",
      "audio": "audio/07-2126079015685627940.mp3",
-     "audio_duration": 32.89,
+     "audio_duration": 31.48,
      "script": "audio/07-2126079015685627940.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 75.91,
+    "intro_duration": 75.7,
     "full": "audio/unmoving-mind-full.mp3",
-    "full_duration": 924.81,
+    "full_duration": 901.51,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 75.91
+      "duration": 75.7
      },
      {
       "file": "audio/01-2124124210348097894.mp3",
       "post_id": "2124124210348097894",
-      "duration": 319.56
+      "duration": 299.0
      },
      {
       "file": "audio/02-2124311217833718252.mp3",
       "post_id": "2124311217833718252",
-      "duration": 32.86
+      "duration": 31.58
      },
      {
       "file": "audio/03-2125721289575068003.mp3",
       "post_id": "2125721289575068003",
-      "duration": 187.38
+      "duration": 189.26
      },
      {
       "file": "audio/04-2125449913559585174.mp3",
       "post_id": "2125449913559585174",
-      "duration": 71.6
+      "duration": 70.37
      },
      {
       "file": "audio/05-2125568477163634820.mp3",
       "post_id": "2125568477163634820",
-      "duration": 151.98
+      "duration": 149.24
      },
      {
       "file": "audio/06-2125606840725860488.mp3",
       "post_id": "2125606840725860488",
-      "duration": 47.2
+      "duration": 49.45
      },
      {
       "file": "audio/07-2126079015685627940.mp3",
       "post_id": "2126079015685627940",
-      "duration": 32.89
+      "duration": 31.48
      }
     ]
    },
@@ -340,7 +340,7 @@
      "title": "Feeling your heartbeat sharpens intuition",
      "url": "https://x.com/z9_s8_y_9/status/2121536288356798663",
      "audio": "audio/01-2121536288356798663.mp3",
-     "audio_duration": 88.76,
+     "audio_duration": 86.26,
      "script": "audio/01-2121536288356798663.txt"
     },
     {
@@ -349,7 +349,7 @@
      "title": "Every heartbeat refreshes the self",
      "url": "https://x.com/z9_s8_y_9/status/2121568586980557002",
      "audio": "audio/02-2121568586980557002.mp3",
-     "audio_duration": 51.59,
+     "audio_duration": 50.63,
      "script": "audio/02-2121568586980557002.txt"
     },
     {
@@ -358,7 +358,7 @@
      "title": "Feeling the pulse between thumb and index finger: the self that is born and dies",
      "url": "https://x.com/z9_s8_y_9/status/2122236981744996478",
      "audio": "audio/03-2122236981744996478.mp3",
-     "audio_duration": 91.72,
+     "audio_duration": 87.64,
      "script": "audio/03-2122236981744996478.txt"
     },
     {
@@ -367,7 +367,7 @@
      "title": "The heart's little brain and the awakening of the heart-soul",
      "url": "https://x.com/z9_s8_y_9/status/2124315987566817741",
      "audio": "audio/04-2124315987566817741.mp3",
-     "audio_duration": 186.96,
+     "audio_duration": 177.61,
      "script": "audio/04-2124315987566817741.txt"
     },
     {
@@ -376,7 +376,7 @@
      "title": "Feel the right atrium fill: the awakening of the heart-soul",
      "url": "https://x.com/z9_s8_y_9/status/2125129006152589574",
      "audio": "audio/05-2125129006152589574.mp3",
-     "audio_duration": 148.43,
+     "audio_duration": 137.27,
      "script": "audio/05-2125129006152589574.txt"
     },
     {
@@ -385,7 +385,7 @@
      "title": "Just once tonight, breathe into the right side of your chest",
      "url": "https://x.com/z9_s8_y_9/status/2125397879498088910",
      "audio": "audio/06-2125397879498088910.mp3",
-     "audio_duration": 89.63,
+     "audio_duration": 84.72,
      "script": "audio/06-2125397879498088910.txt"
     },
     {
@@ -394,7 +394,7 @@
      "title": "Reply: oxygen stored in the muscles",
      "url": "https://x.com/z9_s8_y_9/status/2125134647520907272",
      "audio": "audio/07-2125134647520907272.mp3",
-     "audio_duration": 29.05,
+     "audio_duration": 27.66,
      "script": "audio/07-2125134647520907272.txt"
     },
     {
@@ -403,60 +403,60 @@
      "title": "Reply: the breath enters the heart from below",
      "url": "https://x.com/z9_s8_y_9/status/2125803981629018323",
      "audio": "audio/08-2125803981629018323.mp3",
-     "audio_duration": 15.33,
+     "audio_duration": 14.34,
      "script": "audio/08-2125803981629018323.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 71.13,
+    "intro_duration": 66.82,
     "full": "audio/heart-soul-full.mp3",
-    "full_duration": 778.79,
+    "full_duration": 739.13,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 71.13
+      "duration": 66.82
      },
      {
       "file": "audio/01-2121536288356798663.mp3",
       "post_id": "2121536288356798663",
-      "duration": 88.76
+      "duration": 86.26
      },
      {
       "file": "audio/02-2121568586980557002.mp3",
       "post_id": "2121568586980557002",
-      "duration": 51.59
+      "duration": 50.63
      },
      {
       "file": "audio/03-2122236981744996478.mp3",
       "post_id": "2122236981744996478",
-      "duration": 91.72
+      "duration": 87.64
      },
      {
       "file": "audio/04-2124315987566817741.mp3",
       "post_id": "2124315987566817741",
-      "duration": 186.96
+      "duration": 177.61
      },
      {
       "file": "audio/05-2125129006152589574.mp3",
       "post_id": "2125129006152589574",
-      "duration": 148.43
+      "duration": 137.27
      },
      {
       "file": "audio/06-2125397879498088910.mp3",
       "post_id": "2125397879498088910",
-      "duration": 89.63
+      "duration": 84.72
      },
      {
       "file": "audio/07-2125134647520907272.mp3",
       "post_id": "2125134647520907272",
-      "duration": 29.05
+      "duration": 27.66
      },
      {
       "file": "audio/08-2125803981629018323.mp3",
       "post_id": "2125803981629018323",
-      "duration": 15.33
+      "duration": 14.34
      }
     ]
    },
@@ -498,7 +498,7 @@
      "title": "[Korean Meditation] A practice that goes beyond meditation to change the structure of the body",
      "url": "https://x.com/z9_s8_y_9/status/2122855871235674340",
      "audio": "audio/01-2122855871235674340.mp3",
-     "audio_duration": 477.81,
+     "audio_duration": 442.91,
      "script": "audio/01-2122855871235674340.txt"
     },
     {
@@ -507,7 +507,7 @@
      "title": "The danger of practice built only on relaxation and accumulating qi",
      "url": "https://x.com/z9_s8_y_9/status/2117502269226967363",
      "audio": "audio/02-2117502269226967363.mp3",
-     "audio_duration": 71.58,
+     "audio_duration": 69.28,
      "script": "audio/02-2117502269226967363.txt"
     },
     {
@@ -516,7 +516,7 @@
      "title": "Why a cup of Pu'er before and after dantian breathing helps",
      "url": "https://x.com/z9_s8_y_9/status/2117568545739444364",
      "audio": "audio/03-2117568545739444364.mp3",
-     "audio_duration": 112.93,
+     "audio_duration": 106.71,
      "script": "audio/03-2117568545739444364.txt"
     },
     {
@@ -525,7 +525,7 @@
      "title": "The backlash of a carelessly awakened kundalini",
      "url": "https://x.com/z9_s8_y_9/status/2120025950444572813",
      "audio": "audio/04-2120025950444572813.mp3",
-     "audio_duration": 125.0,
+     "audio_duration": 120.42,
      "script": "audio/04-2120025950444572813.txt"
     },
     {
@@ -534,7 +534,7 @@
      "title": "Reply: kundalini as the Former Heaven original qi",
      "url": "https://x.com/z9_s8_y_9/status/2120493794915443011",
      "audio": "audio/05-2120493794915443011.mp3",
-     "audio_duration": 17.45,
+     "audio_duration": 15.88,
      "script": "audio/05-2120493794915443011.txt"
     },
     {
@@ -543,7 +543,7 @@
      "title": "Kidney fire: the fire within water",
      "url": "https://x.com/z9_s8_y_9/status/2117581896452571384",
      "audio": "audio/06-2117581896452571384.mp3",
-     "audio_duration": 155.25,
+     "audio_duration": 143.54,
      "script": "audio/06-2117581896452571384.txt"
     },
     {
@@ -552,7 +552,7 @@
      "title": "Waking Mingmen and the kidneys to form the Yellow Court: a step-by-step method",
      "url": "https://x.com/z9_s8_y_9/status/2118561408929702048",
      "audio": "audio/07-2118561408929702048.mp3",
-     "audio_duration": 522.06,
+     "audio_duration": 493.27,
      "script": "audio/07-2118561408929702048.txt"
     },
     {
@@ -561,7 +561,7 @@
      "title": "The in-breath that makes kindling for Mingmen",
      "url": "https://x.com/z9_s8_y_9/status/2123608540325752883",
      "audio": "audio/08-2123608540325752883.mp3",
-     "audio_duration": 115.54,
+     "audio_duration": 110.86,
      "script": "audio/08-2123608540325752883.txt"
     },
     {
@@ -570,7 +570,7 @@
      "title": "Making the passage between the lower dantian and Mingmen",
      "url": "https://x.com/z9_s8_y_9/status/2122923788211986645",
      "audio": "audio/09-2122923788211986645.mp3",
-     "audio_duration": 45.92,
+     "audio_duration": 46.18,
      "script": "audio/09-2122923788211986645.txt"
     },
     {
@@ -579,7 +579,7 @@
      "title": "The energy method of the yellow moon rising below the belly",
      "url": "https://x.com/z9_s8_y_9/status/2124359827371753820",
      "audio": "audio/10-2124359827371753820.mp3",
-     "audio_duration": 27.61,
+     "audio_duration": 23.22,
      "script": "audio/10-2124359827371753820.txt"
     },
     {
@@ -588,7 +588,7 @@
      "title": "The One Thing: the energy seed in the empty jar",
      "url": "https://x.com/z9_s8_y_9/status/2124676599002128425",
      "audio": "audio/11-2124676599002128425.mp3",
-     "audio_duration": 115.07,
+     "audio_duration": 107.57,
      "script": "audio/11-2124676599002128425.txt"
     },
     {
@@ -597,7 +597,7 @@
      "title": "Why \"relax\" doesn't work in breathing and meditation",
      "url": "https://x.com/z9_s8_y_9/status/2124682926491336710",
      "audio": "audio/12-2124682926491336710.mp3",
-     "audio_duration": 93.34,
+     "audio_duration": 91.98,
      "script": "audio/12-2124682926491336710.txt"
     },
     {
@@ -606,7 +606,7 @@
      "title": "Energy practice: the fastest highway into absorption",
      "url": "https://x.com/z9_s8_y_9/status/2124752457586929824",
      "audio": "audio/13-2124752457586929824.mp3",
-     "audio_duration": 72.67,
+     "audio_duration": 72.18,
      "script": "audio/13-2124752457586929824.txt"
     },
     {
@@ -615,7 +615,7 @@
      "title": "Reply: energy waking in Mingmen and running along the microtubules",
      "url": "https://x.com/z9_s8_y_9/status/2124333535507132564",
      "audio": "audio/14-2124333535507132564.mp3",
-     "audio_duration": 15.93,
+     "audio_duration": 15.7,
      "script": "audio/14-2124333535507132564.txt"
     },
     {
@@ -624,95 +624,95 @@
      "title": "Mitochondria that give off light",
      "url": "https://x.com/z9_s8_y_9/status/2117781637220253986",
      "audio": "audio/15-2117781637220253986.mp3",
-     "audio_duration": 38.92,
+     "audio_duration": 39.31,
      "script": "audio/15-2117781637220253986.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 76.36,
+    "intro_duration": 73.06,
     "full": "audio/mingmen-yellow-court-full.mp3",
-    "full_duration": 2095.05,
+    "full_duration": 1983.71,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 76.36
+      "duration": 73.06
      },
      {
       "file": "audio/01-2122855871235674340.mp3",
       "post_id": "2122855871235674340",
-      "duration": 477.81
+      "duration": 442.91
      },
      {
       "file": "audio/02-2117502269226967363.mp3",
       "post_id": "2117502269226967363",
-      "duration": 71.58
+      "duration": 69.28
      },
      {
       "file": "audio/03-2117568545739444364.mp3",
       "post_id": "2117568545739444364",
-      "duration": 112.93
+      "duration": 106.71
      },
      {
       "file": "audio/04-2120025950444572813.mp3",
       "post_id": "2120025950444572813",
-      "duration": 125.0
+      "duration": 120.42
      },
      {
       "file": "audio/05-2120493794915443011.mp3",
       "post_id": "2120493794915443011",
-      "duration": 17.45
+      "duration": 15.88
      },
      {
       "file": "audio/06-2117581896452571384.mp3",
       "post_id": "2117581896452571384",
-      "duration": 155.25
+      "duration": 143.54
      },
      {
       "file": "audio/07-2118561408929702048.mp3",
       "post_id": "2118561408929702048",
-      "duration": 522.06
+      "duration": 493.27
      },
      {
       "file": "audio/08-2123608540325752883.mp3",
       "post_id": "2123608540325752883",
-      "duration": 115.54
+      "duration": 110.86
      },
      {
       "file": "audio/09-2122923788211986645.mp3",
       "post_id": "2122923788211986645",
-      "duration": 45.92
+      "duration": 46.18
      },
      {
       "file": "audio/10-2124359827371753820.mp3",
       "post_id": "2124359827371753820",
-      "duration": 27.61
+      "duration": 23.22
      },
      {
       "file": "audio/11-2124676599002128425.mp3",
       "post_id": "2124676599002128425",
-      "duration": 115.07
+      "duration": 107.57
      },
      {
       "file": "audio/12-2124682926491336710.mp3",
       "post_id": "2124682926491336710",
-      "duration": 93.34
+      "duration": 91.98
      },
      {
       "file": "audio/13-2124752457586929824.mp3",
       "post_id": "2124752457586929824",
-      "duration": 72.67
+      "duration": 72.18
      },
      {
       "file": "audio/14-2124333535507132564.mp3",
       "post_id": "2124333535507132564",
-      "duration": 15.93
+      "duration": 15.7
      },
      {
       "file": "audio/15-2117781637220253986.mp3",
       "post_id": "2117781637220253986",
-      "duration": 38.92
+      "duration": 39.31
      }
     ]
    },
@@ -748,7 +748,7 @@
      "title": "How do the energy channels of Daoism and Buddhism differ?",
      "url": "https://x.com/z9_s8_y_9/status/2118531851270992230",
      "audio": "audio/01-2118531851270992230.mp3",
-     "audio_duration": 144.25,
+     "audio_duration": 142.63,
      "script": "audio/01-2118531851270992230.txt"
     },
     {
@@ -757,7 +757,7 @@
      "title": "What happens when you slowly bend just one index finger",
      "url": "https://x.com/z9_s8_y_9/status/2118622725464027201",
      "audio": "audio/02-2118622725464027201.mp3",
-     "audio_duration": 184.37,
+     "audio_duration": 174.68,
      "script": "audio/02-2118622725464027201.txt"
     },
     {
@@ -766,7 +766,7 @@
      "title": "Reply: heels lifted, the index finger bending with the breath",
      "url": "https://x.com/z9_s8_y_9/status/2117867158470599075",
      "audio": "audio/03-2117867158470599075.mp3",
-     "audio_duration": 18.86,
+     "audio_duration": 18.68,
      "script": "audio/03-2117867158470599075.txt"
     },
     {
@@ -775,40 +775,40 @@
      "title": "Reply: thumb toward the little finger, then the index finger, then both together",
      "url": "https://x.com/z9_s8_y_9/status/2121520137807556933",
      "audio": "audio/04-2121520137807556933.mp3",
-     "audio_duration": 19.72,
+     "audio_duration": 19.12,
      "script": "audio/04-2121520137807556933.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 65.65,
+    "intro_duration": 60.53,
     "full": "audio/membrane-and-finger-switches-full.mp3",
-    "full_duration": 435.96,
+    "full_duration": 418.74,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 65.65
+      "duration": 60.53
      },
      {
       "file": "audio/01-2118531851270992230.mp3",
       "post_id": "2118531851270992230",
-      "duration": 144.25
+      "duration": 142.63
      },
      {
       "file": "audio/02-2118622725464027201.mp3",
       "post_id": "2118622725464027201",
-      "duration": 184.37
+      "duration": 174.68
      },
      {
       "file": "audio/03-2117867158470599075.mp3",
       "post_id": "2117867158470599075",
-      "duration": 18.86
+      "duration": 18.68
      },
      {
       "file": "audio/04-2121520137807556933.mp3",
       "post_id": "2121520137807556933",
-      "duration": 19.72
+      "duration": 19.12
      }
     ]
    },
@@ -846,7 +846,7 @@
      "title": "The character 炁: fire inside nothingness",
      "url": "https://x.com/z9_s8_y_9/status/2118202700626288779",
      "audio": "audio/01-2118202700626288779.mp3",
-     "audio_duration": 153.03,
+     "audio_duration": 141.48,
      "script": "audio/01-2118202700626288779.txt"
     },
     {
@@ -855,7 +855,7 @@
      "title": "The practice chart of the Quanzhen Longmen Southern school that opens the spirit eye",
      "url": "https://x.com/z9_s8_y_9/status/2120750067451920389",
      "audio": "audio/02-2120750067451920389.mp3",
-     "audio_duration": 61.44,
+     "audio_duration": 57.97,
      "script": "audio/02-2120750067451920389.txt"
     },
     {
@@ -864,7 +864,7 @@
      "title": "The wall of no-mind and the joy of the bright nature",
      "url": "https://x.com/z9_s8_y_9/status/2121053626718372162",
      "audio": "audio/03-2121053626718372162.mp3",
-     "audio_duration": 218.46,
+     "audio_duration": 211.41,
      "script": "audio/03-2121053626718372162.txt"
     },
     {
@@ -873,7 +873,7 @@
      "title": "Where the wall of no-mind stands: the GABA gate of the thalamus",
      "url": "https://x.com/z9_s8_y_9/status/2121374067366490564",
      "audio": "audio/04-2121374067366490564.mp3",
-     "audio_duration": 44.83,
+     "audio_duration": 42.29,
      "script": "audio/04-2121374067366490564.txt"
     },
     {
@@ -882,7 +882,7 @@
      "title": "Lacan's surplus enjoyment and the wall of no-mind",
      "url": "https://x.com/z9_s8_y_9/status/2121054893540806839",
      "audio": "audio/05-2121054893540806839.mp3",
-     "audio_duration": 78.5,
+     "audio_duration": 73.43,
      "script": "audio/05-2121054893540806839.txt"
     },
     {
@@ -891,7 +891,7 @@
      "title": "Spinoza's joy and the bright nature",
      "url": "https://x.com/z9_s8_y_9/status/2121145048029135333",
      "audio": "audio/06-2121145048029135333.mp3",
-     "audio_duration": 61.26,
+     "audio_duration": 59.9,
      "script": "audio/06-2121145048029135333.txt"
     },
     {
@@ -900,7 +900,7 @@
      "title": "How the bright nature falls into ignorance",
      "url": "https://x.com/z9_s8_y_9/status/2122549418721476779",
      "audio": "audio/07-2122549418721476779.mp3",
-     "audio_duration": 19.88,
+     "audio_duration": 19.41,
      "script": "audio/07-2122549418721476779.txt"
     },
     {
@@ -909,7 +909,7 @@
      "title": "Stop Fighting Your Thoughts: The Korean “Spiral Breathwork” Protocol for Thalamic Calm",
      "url": "https://x.com/z9_s8_y_9/status/2125098723206459861",
      "audio": "audio/08-2125098723206459861.mp3",
-     "audio_duration": 297.59,
+     "audio_duration": 292.55,
      "script": "audio/08-2125098723206459861.txt"
     },
     {
@@ -918,7 +918,7 @@
      "title": "Composure is a trained neural boundary (English)",
      "url": "https://x.com/z9_s8_y_9/status/2125626752294941011",
      "audio": "audio/09-2125626752294941011.mp3",
-     "audio_duration": 41.9,
+     "audio_duration": 38.14,
      "script": "audio/09-2125626752294941011.txt"
     },
     {
@@ -927,7 +927,7 @@
      "title": "No-thought is precision under gravity (English)",
      "url": "https://x.com/z9_s8_y_9/status/2125608835201323133",
      "audio": "audio/10-2125608835201323133.mp3",
-     "audio_duration": 35.74,
+     "audio_duration": 34.27,
      "script": "audio/10-2125608835201323133.txt"
     },
     {
@@ -936,75 +936,75 @@
      "title": "The goat on the cliff: a nervous system with zero latency (English)",
      "url": "https://x.com/z9_s8_y_9/status/2125612491334173132",
      "audio": "audio/11-2125612491334173132.mp3",
-     "audio_duration": 47.88,
+     "audio_duration": 47.78,
      "script": "audio/11-2125612491334173132.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 68.28,
+    "intro_duration": 65.02,
     "full": "audio/wall-of-no-mind-full.mp3",
-    "full_duration": 1137.29,
+    "full_duration": 1092.15,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 68.28
+      "duration": 65.02
      },
      {
       "file": "audio/01-2118202700626288779.mp3",
       "post_id": "2118202700626288779",
-      "duration": 153.03
+      "duration": 141.48
      },
      {
       "file": "audio/02-2120750067451920389.mp3",
       "post_id": "2120750067451920389",
-      "duration": 61.44
+      "duration": 57.97
      },
      {
       "file": "audio/03-2121053626718372162.mp3",
       "post_id": "2121053626718372162",
-      "duration": 218.46
+      "duration": 211.41
      },
      {
       "file": "audio/04-2121374067366490564.mp3",
       "post_id": "2121374067366490564",
-      "duration": 44.83
+      "duration": 42.29
      },
      {
       "file": "audio/05-2121054893540806839.mp3",
       "post_id": "2121054893540806839",
-      "duration": 78.5
+      "duration": 73.43
      },
      {
       "file": "audio/06-2121145048029135333.mp3",
       "post_id": "2121145048029135333",
-      "duration": 61.26
+      "duration": 59.9
      },
      {
       "file": "audio/07-2122549418721476779.mp3",
       "post_id": "2122549418721476779",
-      "duration": 19.88
+      "duration": 19.41
      },
      {
       "file": "audio/08-2125098723206459861.mp3",
       "post_id": "2125098723206459861",
-      "duration": 297.59
+      "duration": 292.55
      },
      {
       "file": "audio/09-2125626752294941011.mp3",
       "post_id": "2125626752294941011",
-      "duration": 41.9
+      "duration": 38.14
      },
      {
       "file": "audio/10-2125608835201323133.mp3",
       "post_id": "2125608835201323133",
-      "duration": 35.74
+      "duration": 34.27
      },
      {
       "file": "audio/11-2125612491334173132.mp3",
       "post_id": "2125612491334173132",
-      "duration": 47.88
+      "duration": 47.78
      }
     ]
    },
@@ -1041,7 +1041,7 @@
      "title": "Geng-Chen day: two great gears behind the clash",
      "url": "https://x.com/z9_s8_y_9/status/2117077032685420671",
      "audio": "audio/01-2117077032685420671.mp3",
-     "audio_duration": 97.44,
+     "audio_duration": 92.97,
      "script": "audio/01-2117077032685420671.txt"
     },
     {
@@ -1050,7 +1050,7 @@
      "title": "Ren-Wu day: water above, fire below",
      "url": "https://x.com/z9_s8_y_9/status/2117866396935950353",
      "audio": "audio/02-2117866396935950353.mp3",
-     "audio_duration": 109.77,
+     "audio_duration": 104.91,
      "script": "audio/02-2117866396935950353.txt"
     },
     {
@@ -1059,7 +1059,7 @@
      "title": "Trump's chart on the Ren-Wu day: the paradox of wood feeding fire",
      "url": "https://x.com/z9_s8_y_9/status/2117870815693967861",
      "audio": "audio/03-2117870815693967861.mp3",
-     "audio_duration": 287.43,
+     "audio_duration": 284.42,
      "script": "audio/03-2117870815693967861.txt"
     },
     {
@@ -1068,7 +1068,7 @@
      "title": "Gui-Wei day: closing the vault of the Jia-Xu decade",
      "url": "https://x.com/z9_s8_y_9/status/2118161084561694999",
      "audio": "audio/04-2118161084561694999.mp3",
-     "audio_duration": 177.08,
+     "audio_duration": 167.92,
      "script": "audio/04-2118161084561694999.txt"
     },
     {
@@ -1077,7 +1077,7 @@
      "title": "Jia-Shen day: the changing of the decade",
      "url": "https://x.com/z9_s8_y_9/status/2118371627159445662",
      "audio": "audio/05-2118371627159445662.mp3",
-     "audio_duration": 78.34,
+     "audio_duration": 73.9,
      "script": "audio/05-2118371627159445662.txt"
     },
     {
@@ -1086,7 +1086,7 @@
      "title": "Jia-Shen day: turning the four births into a turbine",
      "url": "https://x.com/z9_s8_y_9/status/2118517341457904096",
      "audio": "audio/06-2118517341457904096.mp3",
-     "audio_duration": 109.11,
+     "audio_duration": 105.74,
      "script": "audio/06-2118517341457904096.txt"
     },
     {
@@ -1095,7 +1095,7 @@
      "title": "The Ding-You Jade Maiden and the breath of the chest",
      "url": "https://x.com/z9_s8_y_9/status/2118925298481947128",
      "audio": "audio/07-2118925298481947128.mp3",
-     "audio_duration": 87.25,
+     "audio_duration": 80.54,
      "script": "audio/07-2118925298481947128.txt"
     },
     {
@@ -1104,7 +1104,7 @@
      "title": "'97 Yiwu wild-arbor green cake: the year of the Ding-Chou Jade Maiden",
      "url": "https://x.com/z9_s8_y_9/status/2119012499810849050",
      "audio": "audio/08-2119012499810849050.mp3",
-     "audio_duration": 85.34,
+     "audio_duration": 83.3,
      "script": "audio/08-2119012499810849050.txt"
     },
     {
@@ -1113,7 +1113,7 @@
      "title": "Bing-Xu day: '87 White Needle Golden Lotus, and the One Thing rising and falling",
      "url": "https://x.com/z9_s8_y_9/status/2119244247182557468",
      "audio": "audio/09-2119244247182557468.mp3",
-     "audio_duration": 174.32,
+     "audio_duration": 165.88,
      "script": "audio/09-2119244247182557468.txt"
     },
     {
@@ -1122,70 +1122,70 @@
      "title": "Ding-Hai day: the Jade Maiden of the decade descends in person",
      "url": "https://x.com/z9_s8_y_9/status/2119620402020544971",
      "audio": "audio/10-2119620402020544971.mp3",
-     "audio_duration": 131.92,
+     "audio_duration": 125.94,
      "script": "audio/10-2119620402020544971.txt"
     }
    ],
    "audio": {
     "intro": "audio/00-intro.mp3",
-    "intro_duration": 56.19,
+    "intro_duration": 54.33,
     "full": "audio/qimen-days-full.mp3",
-    "full_duration": 1401.94,
+    "full_duration": 1347.6,
     "clips": [
      {
       "file": "audio/00-intro.mp3",
       "post_id": null,
-      "duration": 56.19
+      "duration": 54.33
      },
      {
       "file": "audio/01-2117077032685420671.mp3",
       "post_id": "2117077032685420671",
-      "duration": 97.44
+      "duration": 92.97
      },
      {
       "file": "audio/02-2117866396935950353.mp3",
       "post_id": "2117866396935950353",
-      "duration": 109.77
+      "duration": 104.91
      },
      {
       "file": "audio/03-2117870815693967861.mp3",
       "post_id": "2117870815693967861",
-      "duration": 287.43
+      "duration": 284.42
      },
      {
       "file": "audio/04-2118161084561694999.mp3",
       "post_id": "2118161084561694999",
-      "duration": 177.08
+      "duration": 167.92
      },
      {
       "file": "audio/05-2118371627159445662.mp3",
       "post_id": "2118371627159445662",
-      "duration": 78.34
+      "duration": 73.9
      },
      {
       "file": "audio/06-2118517341457904096.mp3",
       "post_id": "2118517341457904096",
-      "duration": 109.11
+      "duration": 105.74
      },
      {
       "file": "audio/07-2118925298481947128.mp3",
       "post_id": "2118925298481947128",
-      "duration": 87.25
+      "duration": 80.54
      },
      {
       "file": "audio/08-2119012499810849050.mp3",
       "post_id": "2119012499810849050",
-      "duration": 85.34
+      "duration": 83.3
      },
      {
       "file": "audio/09-2119244247182557468.mp3",
       "post_id": "2119244247182557468",
-      "duration": 174.32
+      "duration": 165.88
      },
      {
       "file": "audio/10-2119620402020544971.mp3",
       "post_id": "2119620402020544971",
-      "duration": 131.92
+      "duration": 125.94
      }
     ]
    },

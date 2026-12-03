@@ -2,7 +2,7 @@
 import json,os,re,datetime as dt
 B='/workspace/gurumaxx'; REPO='/workspace/li-gong-repo'; C=REPO+'/collections'; U='https://x.com/z9_s8_y_9/status/'
 tx=json.load(open(B+'/coll/tx_full.json')); clusters=json.load(open(B+'/coll/clusters.json'))
-state=json.load(open(B+'/collections_state.json')) if os.path.exists(B+'/collections_state.json') else {'clusters':{}}
+state=json.load(open(B+'/collections_state_adrian.json')) if os.path.exists(B+'/collections_state_adrian.json') else {'clusters':{}}
 raw={}
 for l in open(B+'/raw/posts.jsonl'):
     p=json.loads(l); raw[p['id']]=p
@@ -54,7 +54,7 @@ for cl in clusters:
     if cl['media']:
         r+=["","## Related diagrams and videos",""]+[f"- [{t}](../../{p})" for t,p in cl['media']]
     r+=["","## Notes","","- The translations are the same as in the day files under [graph/translated/](../../graph/translated/README.md); key terms follow the [glossary](../../graph/translated/GLOSSARY.md). Images attached to the posts are not stored.",
-        "- Audio: Fish Audio TTS (model s2.1-pro, voice \"David\"), mp3 192 kbps mono, loudness-normalized. Each clip has its exact spoken script beside it as a `.txt` (Hangul and Hanja in parentheses are left out of the narration). Every clip was checked with Fish speech recognition for word recall of at least 0.85.",""]
+        "- Audio: Fish Audio TTS (model s2.1-pro, voice \"Adrian\", re-voiced 2026-12-02), mp3 192 kbps mono, loudness-normalized. Each clip has its exact spoken script beside it as a `.txt` (Hangul and Hanja in parentheses are left out of the narration). Every clip was checked with Fish speech recognition against its script for missing, extra or repeated words.",""]
     open(f"{d}/README.md",'w').write('\n'.join(r))
     # teaching.md
     t=[f"# {cl['title']}",f"### {cl['native']}","",f"*Posts by 마리지천 摩利支天 ([@z9_s8_y_9](https://x.com/z9_s8_y_9)), {dr} (KST), in reading order. Translated from the Korean; posts he wrote in English are reproduced as published. Bracketed italic notes are the translator's.*",""]
@@ -73,7 +73,7 @@ for cl in clusters:
         related_media=[dict(title=a,path=p) for a,p in cl['media']],
         readme=f"collections/{slug}/README.md",teaching=f"collections/{slug}/teaching.md"))
 json.dump(dict(generated=dt.datetime.now().isoformat(timespec='seconds'),source="https://x.com/z9_s8_y_9",
-     voice=dict(provider='Fish Audio',model='s2.1-pro',voice='David',reference_id='72324f5951924b2eb27faaf5630153b4'),collections=index),
+     voice=dict(provider='Fish Audio',model='s2.1-pro',voice='Adrian',reference_id='bf322df2096a46f18c579d0baa36f41d'),collections=index),
      open(C+'/index.json','w'),ensure_ascii=False,indent=1)
 L=["# Collections","","The latest teachings of 마리지천 摩利支天 ([@z9_s8_y_9](https://x.com/z9_s8_y_9)), grouped by topic. Each collection has an overview, the full English text in reading order (`teaching.md`), and narrated audio: one clip per post plus a single full-length mp3. Machine-readable index for the website: [index.json](index.json).","",
    "| # | Collection | Posts | Dates (KST) | Full audio |","|---|---|---|---|---|"]
